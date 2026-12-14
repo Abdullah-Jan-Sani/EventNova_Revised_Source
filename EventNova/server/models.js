@@ -1,0 +1,15 @@
+import mongoose from 'mongoose';
+const S=mongoose.Schema; const model=(n,s)=>mongoose.model(n,new S(s,{timestamps:true}));
+export const User=model('User',{name:{type:String,required:true},email:{type:String,unique:true,required:true},password:{type:String,select:false},role:{type:String,enum:['customer','organizer','admin'],default:'customer'},active:{type:Boolean,default:true},favorites:[String],avatar:String,tokenVersion:{type:Number,default:0}});
+export const Event=model('Event',{title:String,description:String,category:String,city:String,venue:String,venueId:String,date:Date,owner:String,status:{type:String,default:'pending'},rows:Number,columns:Number,price:Number,sections:[{name:String,rows:Number,columns:Number,price:Number}],schedule:String,rules:String,accessibility:String,cancellationHours:{type:Number,default:0},payAtVenue:Boolean,image:String});
+export const Seat=model('Seat',{event:String,label:String,row:Number,section:String,price:Number,category:String,accessible:Boolean,state:{type:String,enum:['available','held','booked','unavailable'],default:'available'},holder:String,expires:Date,booking:String}); Seat.schema.index({event:1,label:1},{unique:true}); Seat.schema.index({state:1,expires:1});
+export const Booking=model('Booking',{user:String,event:String,reference:{type:String,unique:true},key:String,attendee:String,seats:[String],total:Number,subtotal:Number,fee:Number,discount:Number,method:String,status:String,paymentReference:String,paymentStatus:String,eventTitle:String,eventDate:Date,eventVenue:String,tickets:[{code:String,seat:String,category:String,used:{type:Boolean,default:false},checkedAt:Date}]}); Booking.schema.index({user:1,key:1},{unique:true}); Booking.schema.index({'tickets.code':1},{unique:true,sparse:true});
+export const Notice=model('Notice',{user:String,message:String,read:{type:Boolean,default:false},key:String}); Notice.schema.index({user:1,key:1},{unique:true,partialFilterExpression:{key:{$type:'string'}}});
+export const Audit=model('Audit',{actor:String,action:String});
+export const Category=model('Category',{name:{type:String,unique:true,required:true},archived:{type:Boolean,default:false}});
+export const Venue=model('Venue',{name:String,city:String,owner:String,rows:Number,columns:Number,sections:[{name:String,rows:Number,columns:Number,price:Number}],archived:{type:Boolean,default:false}});
+export const Discount=model('Discount',{code:String,percent:Number,owner:String,active:{type:Boolean,default:true}}); Discount.schema.index({owner:1,code:1},{unique:true});
+export const Reset=model('PasswordResetToken',{user:String,digest:{type:String,unique:true},expires:Date}); Reset.schema.index({expires:1},{expireAfterSeconds:0});
+export const Subscription=model('Subscription',{email:{type:String,unique:true}});
+export const Contact=model('Contact',{name:String,email:String,message:String});
+export const PaymentAttempt=model('PaymentAttempt',{user:String,event:String,key:String,method:String,status:String,reference:{type:String,unique:true}});PaymentAttempt.schema.index({user:1,key:1,status:1},{unique:true});

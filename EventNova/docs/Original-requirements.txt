@@ -1,0 +1,1673 @@
+# EventNova — Premium Event Booking and Ticketing Platform
+
+## 1. Role and development objective
+
+Act as an expert senior full-stack web developer, React.js specialist, UI/UX designer, software architect, database engineer, cybersecurity specialist and quality assurance engineer.
+
+Develop a complete, professional, visually impressive and fully functional event booking and ticketing web application named **EventNova**.
+
+This is an intermediate-level university web development project, but its visual quality, architecture, functionality and user experience should resemble a commercially deployable product.
+
+The application must not look like a basic university assignment, generic website template, static demonstration or unfinished prototype.
+
+Build a complete full-stack application with persistent database storage, secure authentication, real-time functionality, interactive interfaces and practical business logic.
+
+## 2. Project overview
+
+EventNova is a centralized digital platform where customers can discover upcoming events, explore event details, select their preferred seats interactively, reserve tickets, complete simulated payments and receive downloadable QR-based digital tickets.
+
+Event organizers can create events, configure venues, manage ticket sales, monitor attendees and verify tickets.
+
+Administrators can manage the entire platform, approve events, monitor transactions, manage users and access advanced analytics.
+
+The platform should support multiple event industries, including:
+
+- Music concerts
+- Sports events
+- University events
+- Technology conferences
+- Business seminars
+- Workshops
+- Festivals
+- Gaming and esports
+- Theatre and cinema
+- Cultural events
+- Exhibitions
+- Private and VIP events
+
+## 3. Core standout features
+
+The three primary standout features of this project are:
+
+1. **Interactive seat selection using AJAX and real-time communication.**
+2. **Automated QR code ticket generation and secure ticket verification.**
+3. **Advanced database-driven administrative analytics dashboard.**
+
+These features must be fully functional and receive special attention during implementation.
+
+## 4. Technology stack
+
+### Frontend
+
+- React.js with Vite
+- JavaScript ES6+
+- HTML5
+- CSS3
+- Tailwind CSS
+- React Router DOM
+- Axios for AJAX requests
+- Framer Motion for animations
+- Lucide React for professional icons
+- Recharts for data visualization
+- React Hook Form for form handling
+- React Context API for authentication and theme management
+- React Three Fiber and Drei for selected lightweight 3D visual elements, where appropriate
+
+### Backend
+
+- Node.js
+- Express.js
+- RESTful APIs
+- Socket.IO for real-time communication
+- JWT authentication
+- bcrypt password hashing
+- Express middleware
+- Centralized error handling
+- Server-side validation
+
+### Database
+
+- MongoDB
+- Mongoose ODM
+- Proper schemas and relationships
+- Database indexes
+- Atomic operations and transactions where required
+
+### Additional technologies
+
+- QRCode for digital ticket generation
+- jsPDF for PDF ticket downloads
+- Browser-based QR scanning library
+- Multer for controlled image uploads
+- Git and GitHub for version control
+- Vitest for frontend testing
+- Supertest for backend API testing
+
+Use compatible stable package versions.
+
+All essential development tools, libraries and services must be free of cost. Do not require paid APIs, subscriptions or premium UI templates.
+
+## 5. Official brand identity
+
+### Application name
+
+**EventNova**
+
+### Tagline
+
+**Moments worth experiencing.**
+
+### Brand personality
+
+- Luxurious
+- Modern
+- Sophisticated
+- Trustworthy
+- Cinematic
+- Premium
+- Technologically advanced
+
+Create an original EventNova logo that combines the concepts of event tickets, a nova spark and premium experiences.
+
+Use one consistent official logo across the entire platform, including:
+
+- Navigation bar
+- Authentication pages
+- Loading screen
+- Customer dashboard
+- Organizer dashboard
+- Admin dashboard
+- Digital tickets
+- PDF reports
+- Website favicon
+
+The logo must work in both light and dark themes.
+
+## 6. Official UI design system — Obsidian Gold
+
+Implement a premium dual-theme visual identity named **Obsidian Gold**.
+
+The two supported themes must be:
+
+### Theme 1: Obsidian Gold — Dark Mode
+
+Use luxurious matte black backgrounds, metallic gold accents, cinematic imagery and premium dark surfaces.
+
+Color palette:
+
+- Primary background: #0A0A0A
+- Secondary background: #111111
+- Card surface: #171717
+- Elevated surface: #202020
+- Primary metallic gold: #D4AF37
+- Secondary gold: #B8860B
+- Champagne accent: #F5E6CA
+- Primary text: #FFFFFF
+- Secondary text: #A3A3A3
+- Border color: #333333
+
+### Theme 2: Ivory Gold — Light Mode
+
+Use elegant ivory-white backgrounds, champagne accents, metallic gold borders and soft premium shadows.
+
+Color palette:
+
+- Primary background: #FAF9F6
+- Secondary background: #F5F2EB
+- Card surface: #FFFFFF
+- Elevated surface: #FFFFFF
+- Primary metallic gold: #D4AF37
+- Accessible dark gold: #92701B
+- Champagne accent: #F0E6D2
+- Primary text: #171717
+- Secondary text: #666666
+- Border color: #E8E2D6
+
+### Functional colors
+
+Maintain distinct functional colors across both themes:
+
+- Success: Green
+- Error: Red
+- Warning: Amber
+- Information: Blue
+
+Ensure sufficient contrast in both themes.
+
+### Typography
+
+Use:
+
+- Playfair Display for luxury headings and editorial typography.
+- Plus Jakarta Sans for navigation, buttons, forms, dashboards and general interface text.
+
+Use consistent font sizes, weights, spacing and visual hierarchy.
+
+### Visual design direction
+
+Implement:
+
+- Premium metallic gold gradients
+- Cinematic event photography
+- Sophisticated glassmorphism
+- Realistic metallic surfaces
+- Elegant golden borders
+- Soft shadows
+- Subtle golden glows
+- High-quality iconography
+- Generous whitespace
+- Professional data visualization
+- Floating decorative elements
+- Modern editorial layouts
+- Consistent component styling
+
+Avoid excessive glowing effects, excessive gradients, cluttered layouts and unnecessary visual effects.
+
+## 7. Premium 3D graphics and visual elements
+
+Introduce carefully designed 3D-style visual elements to improve the overall quality of the website.
+
+Include:
+
+- Floating metallic gold event tickets
+- Three-dimensional ticket illustrations
+- Metallic EventNova logo treatments
+- Interactive ticket card tilt effects
+- Cinematic hero section graphics
+- Layered venue illustrations
+- Premium booking confirmation visuals
+- Three-dimensional decorative elements
+- Subtle depth and realistic shadows
+
+Use CSS transforms, SVG, optimized graphics and lightweight React Three Fiber scenes where appropriate.
+
+Do not make the entire website dependent on heavy 3D rendering.
+
+Provide lightweight fallbacks for low-performance devices and users who prefer reduced motion.
+
+All visual elements must support both light and dark themes.
+
+## 8. Global theme switching system
+
+Implement a complete theme management system using React Context API, CSS variables and Tailwind CSS.
+
+Requirements:
+
+- One-click dark/light theme switching
+- Sun and moon icons
+- Theme switcher in the main navigation bar
+- Theme switcher in all dashboards
+- Persistent theme preference using localStorage
+- Automatic restoration of the selected theme
+- Smooth theme transitions
+- Optional system theme detection
+- Consistent styling across all pages
+
+Both themes must share the same layout, branding, functionality and component structure.
+
+Do not create two separate applications for the themes.
+
+## 9. User roles and access control
+
+Implement three separate user roles.
+
+### Customer
+
+Customers should be able to:
+
+- Register and log in.
+- Discover upcoming events.
+- Search and filter events.
+- View event details.
+- Select preferred seats.
+- Reserve and book tickets.
+- Complete simulated payments.
+- Download QR-based tickets.
+- View booking history.
+- Cancel eligible bookings.
+- Save favorite events.
+- Receive notifications.
+- Manage personal profiles.
+
+### Event Organizer
+
+Organizers should be able to:
+
+- Create and manage events.
+- Submit events for administrative approval.
+- Configure venues.
+- Design seating layouts.
+- Set ticket categories and prices.
+- Configure event schedules.
+- View customer bookings.
+- Manage attendees.
+- Monitor ticket sales.
+- Verify QR tickets.
+- Access event-specific analytics.
+- Export reports.
+
+### Administrator
+
+Administrators should be able to:
+
+- Manage all users.
+- Manage organizers.
+- Approve or reject events.
+- Manage event categories.
+- Manage venues.
+- Monitor bookings.
+- Monitor simulated transactions.
+- Manage cancellations and refunds.
+- Suspend or reactivate accounts.
+- View platform-wide analytics.
+- Export reports.
+- Monitor audit logs and system activity.
+
+Implement secure role-based access control on both frontend and backend.
+
+Users must not be able to grant themselves administrator privileges through public registration or API manipulation.
+
+## 10. Authentication and account management
+
+Implement a complete authentication system containing:
+
+- Customer registration
+- Organizer registration
+- Secure login
+- Logout
+- Password visibility toggle
+- Password strength indicator
+- Confirm password validation
+- Email validation
+- Duplicate email prevention
+- Secure password hashing
+- JWT authentication
+- Session expiration handling
+- Protected routes
+- Role-based navigation
+- Profile editing
+- Profile picture upload
+- Change password functionality
+- Secure password reset workflow
+
+Use secure token handling and appropriate cookie or session security.
+
+Create the initial administrator through a secure seed script or controlled administrative setup process.
+
+Authentication pages must feature premium Obsidian Gold and Ivory Gold styling.
+
+Include elegant form animations, meaningful error messages and loading indicators.
+
+## 11. Website navigation
+
+Create a professional responsive navigation system.
+
+### Public navigation
+
+- Home
+- Explore Events
+- Categories
+- Upcoming Events
+- About Us
+- Contact
+- Search
+- Theme Switcher
+- Sign In
+- Create Account
+
+### Authenticated customer navigation
+
+- Home
+- Explore Events
+- My Bookings
+- My Tickets
+- Favorites
+- Notifications
+- Profile
+- Theme Switcher
+- Logout
+
+### Dashboard navigation
+
+Use collapsible sidebars with professional icons, active-page indicators, breadcrumbs and responsive mobile navigation.
+
+Include a global search bar where appropriate.
+
+## 12. Homepage
+
+Develop a cinematic and visually impressive homepage.
+
+Include the following sections:
+
+### Hero section
+
+- Full-width cinematic event imagery
+- EventNova branding
+- Premium headline
+- Short platform description
+- Explore Events button
+- Featured Event button
+- Floating metallic ticket graphics
+- Animated decorative elements
+- Integrated event search
+
+### Featured events
+
+Display selected events using premium event cards containing:
+
+- Event image
+- Event title
+- Category
+- Date
+- Location
+- Starting ticket price
+- Availability status
+- Favorite button
+- View Event button
+
+### Additional homepage sections
+
+- Trending events
+- Upcoming events
+- Popular event categories
+- Recommended events
+- Events near a user-selected city
+- Recently added events
+- VIP experiences
+- Promotional banners
+- How EventNova works
+- Platform statistics
+- Customer testimonials using clearly identified sample data until real testimonials exist
+- Frequently asked questions
+- Newsletter subscription
+- Professional footer
+
+Use realistic sample events with properly licensed or original imagery.
+
+## 13. Event discovery and advanced search
+
+Develop a dedicated Explore Events page.
+
+Implement dynamic search and filtering using AJAX without refreshing the entire page.
+
+Users must be able to search or filter by:
+
+- Event name
+- Category
+- City
+- Venue
+- Date
+- Date range
+- Ticket price
+- Ticket availability
+- Popularity
+- Organizer
+
+Include:
+
+- Debounced search
+- Multiple filters
+- Sorting options
+- Grid view
+- List view
+- Pagination
+- Clear filters
+- Loading skeletons
+- Empty-result states
+- Error states
+
+Retrieve matching event data from the backend.
+
+## 14. Event details page
+
+Every event must have a dedicated details page.
+
+Include:
+
+- Cinematic event banner
+- Event title
+- Event category
+- Detailed description
+- Event date and time
+- Venue information
+- Organizer profile
+- Ticket categories
+- Ticket prices
+- Available seats
+- Event schedule
+- Event rules
+- Age restrictions where applicable
+- Accessibility information
+- Cancellation policy
+- Event image gallery
+- Favorite button
+- Share event button
+- Related events
+- Book Now button
+
+Include a sticky booking summary on desktop and a mobile-friendly booking action on smaller screens.
+
+Display actual database information rather than hardcoded content.
+
+## 15. Interactive seat selection system
+
+This is one of the most important features of the project.
+
+Develop a fully interactive seating reservation system using React.js, AJAX, MongoDB and Socket.IO.
+
+### Seating interface
+
+Include:
+
+- Visual stage or performance area
+- Multiple seating sections
+- Row labels
+- Seat numbers
+- VIP seating
+- Premium seating
+- Standard seating
+- Accessible seating
+- Blocked seating
+- Different prices for each category
+- Interactive seat selection
+- Seat deselection
+- Seat hover tooltips
+- Zoom in and zoom out
+- Reset view
+- Fullscreen seating view
+- Touch-friendly controls
+- Selected-seat summary
+- Automatic price calculation
+
+### Seat states
+
+Use consistent seat state indicators:
+
+- Available: Green
+- Selected: Metallic Gold
+- Temporarily reserved: Amber
+- Booked: Red
+- Unavailable: Grey
+
+Provide a clear visual legend and accessible text labels.
+
+### Real-time seat locking
+
+When a customer selects a seat:
+
+1. Send an AJAX reservation request to the backend.
+2. Validate the seat's availability.
+3. Temporarily lock the seat for that customer.
+4. Start a five-minute reservation countdown.
+5. Broadcast updated availability using Socket.IO.
+6. Prevent other customers from reserving the same seat.
+
+If the reservation expires or the customer releases the seat, make it available again.
+
+Use server-side timestamps, atomic database operations and transactions where appropriate.
+
+Do not rely only on frontend seat colors or JavaScript countdowns to prevent duplicate bookings.
+
+The backend must verify seat availability, ownership, reservation expiration and pricing before confirming the booking.
+
+## 16. Booking and checkout workflow
+
+Develop a complete multi-step booking experience.
+
+### Step 1 — Event selection
+
+Select an event and review its details.
+
+### Step 2 — Seat selection
+
+Choose available seats using the interactive seating map.
+
+### Step 3 — Booking review
+
+Display:
+
+- Event name
+- Selected seats
+- Ticket categories
+- Ticket quantities
+- Ticket prices
+- Service charges
+- Discount codes
+- Final payable amount
+
+### Step 4 — Attendee information
+
+Collect necessary attendee details using validated forms.
+
+### Step 5 — Payment
+
+Select and complete a simulated payment method.
+
+### Step 6 — Confirmation
+
+Display booking confirmation and generate digital tickets.
+
+Include:
+
+- Animated booking progress indicator
+- Reservation countdown
+- Back and continue navigation
+- Secure booking reference
+- Clear validation
+- Payment failure recovery
+- Booking cancellation handling
+
+All prices, discounts and fees must be calculated and validated on the backend.
+
+## 17. Payment system
+
+Implement a realistic simulated payment gateway for academic purposes.
+
+Support:
+
+- Simulated debit or credit card payment
+- Simulated JazzCash payment
+- Simulated Easypaisa payment
+- Pay at venue, where enabled
+
+Use Pakistani Rupees (PKR) as the default currency.
+
+Include:
+
+- Payment method selection
+- Transaction reference generation
+- Payment processing animation
+- Successful payment state
+- Failed payment state
+- Cancelled payment state
+- Pending payment state
+- Simulated refund status
+- Payment history
+
+Clearly identify the payment environment as simulated.
+
+Do not collect or store real card numbers, banking passwords, PINs, OTPs or sensitive financial information.
+
+Implement server-controlled payment simulation and idempotent booking confirmation to prevent duplicate transactions and tickets.
+
+Design the payment architecture so that a real payment gateway can be integrated in the future.
+
+## 18. Automated QR ticket generation
+
+This is the second major standout feature.
+
+After successful booking confirmation, automatically generate a unique digital ticket for every booked seat.
+
+Each ticket must contain:
+
+- EventNova logo
+- Event banner
+- Event name
+- Event date
+- Event time
+- Venue
+- Customer or attendee name
+- Ticket category
+- Seat number
+- Booking reference
+- Unique ticket ID
+- QR code
+- Ticket status
+- Entry instructions
+
+### Digital ticket design
+
+Create luxurious metallic ticket designs using:
+
+- Black and gold styling in dark mode
+- Ivory and gold styling in light mode
+- Metallic gradients
+- Perforated ticket edges
+- Elegant typography
+- Holographic-style visual accents
+- Interactive card tilt effects
+- High-contrast QR code area
+
+Ensure decorative effects never interfere with QR scanning.
+
+### Ticket functionality
+
+Implement:
+
+- View digital ticket
+- Download PDF ticket
+- Print ticket
+- Mobile-friendly ticket view
+- Download individual tickets
+- Download booking tickets together
+- Ticket verification status
+
+Generate secure, unpredictable QR verification identifiers.
+
+Do not include unnecessary personal information inside QR codes.
+
+## 19. QR ticket verification system
+
+Create a dedicated ticket verification workspace for authorized organizers and administrators.
+
+Include:
+
+- Camera-based QR scanning
+- Manual ticket ID entry
+- Ticket validity checking
+- Event matching
+- Booking information
+- Attendee information
+- Seat information
+- Check-in confirmation
+- Duplicate ticket detection
+- Cancelled ticket detection
+- Invalid ticket warnings
+- Check-in history
+
+Display clear visual feedback:
+
+- Valid ticket
+- Invalid ticket
+- Already checked in
+- Cancelled ticket
+- Wrong event
+
+Prevent duplicate check-ins through atomic backend validation.
+
+Organizers must only verify tickets belonging to events they are authorized to manage.
+
+Support manual ticket entry when camera access is unavailable.
+
+## 20. Customer dashboard
+
+Develop a personalized customer dashboard.
+
+Include:
+
+- Personalized welcome message
+- Upcoming booked events
+- Active bookings
+- My tickets
+- Booking history
+- Saved events
+- Cancelled bookings
+- Payment history
+- Notifications
+- Profile settings
+
+Add useful summary cards:
+
+- Total bookings
+- Upcoming events
+- Active tickets
+- Saved events
+
+Allow customers to:
+
+- View booking details.
+- Download tickets.
+- Print tickets.
+- Cancel eligible bookings.
+- Review payment status.
+- Update profile information.
+
+Use real authenticated customer data.
+
+## 21. Event organizer dashboard
+
+Develop a professional event organizer workspace.
+
+Include:
+
+- Personalized welcome section
+- Total events
+- Active events
+- Upcoming events
+- Pending approvals
+- Tickets sold
+- Simulated revenue
+- Event occupancy
+- Recent bookings
+- Recent check-ins
+
+### Organizer modules
+
+- Event management
+- Venue management
+- Seating layout editor
+- Ticket category management
+- Booking management
+- Attendee management
+- QR ticket scanner
+- Discount management
+- Event analytics
+- Reports
+- Profile settings
+
+Provide complete CRUD functionality for organizer-owned events and configurations.
+
+Respect administrator approval requirements and existing confirmed bookings.
+
+## 22. Admin analytics dashboard
+
+This is the third major standout feature.
+
+Create a premium, data-driven administrative dashboard using React.js and Recharts.
+
+### KPI cards
+
+Include:
+
+- Total registered users
+- Total customers
+- Total organizers
+- Total events
+- Active events
+- Pending event approvals
+- Total bookings
+- Total tickets sold
+- Total simulated revenue
+- Cancelled bookings
+- Average event occupancy
+- Total check-ins
+
+### Interactive analytics charts
+
+Include:
+
+- Monthly booking trends
+- Revenue trends
+- Daily ticket sales
+- Event category distribution
+- Ticket sales by event
+- Seat occupancy
+- User registration growth
+- Payment method distribution
+- Booking status distribution
+- Event performance comparison
+- Attendance and check-in statistics
+
+### Analytics functionality
+
+Implement:
+
+- Date range filters
+- Event filters
+- Category filters
+- Organizer filters
+- Searchable data tables
+- Sorting
+- Pagination
+- CSV export
+- Printable reports
+- Recent activity feed
+
+All analytics must be calculated from actual database records.
+
+Do not use hardcoded chart values as the final implementation.
+
+Style the charts consistently with Obsidian Gold and Ivory Gold themes while using distinguishable data series.
+
+## 23. Administrator management modules
+
+Implement dedicated management pages for:
+
+- Customers
+- Organizers
+- Events
+- Event categories
+- Venues
+- Bookings
+- Tickets
+- Payments
+- Cancellations
+- Simulated refunds
+- Discount codes
+- Reports
+- Notifications
+- Audit logs
+- System settings
+
+Include:
+
+- Search
+- Filters
+- Pagination
+- Create and edit forms
+- Confirmation dialogs
+- Status indicators
+- View details
+- Approve and reject actions
+- Suspend and reactivate actions
+
+Use soft deletion or archival where necessary to preserve transaction and booking history.
+
+## 24. Event and venue management
+
+Implement complete CRUD functionality for:
+
+- Events
+- Event categories
+- Venues
+- Seating sections
+- Seat configurations
+- Ticket categories
+- Event schedules
+- Discount codes
+
+Allow organizers to configure venue layouts using:
+
+- Number of sections
+- Section names
+- Number of rows
+- Seats per row
+- Row labels
+- Seat numbering
+- Ticket categories
+- Seat prices
+- Accessible seats
+- Blocked seats
+- Stage location
+
+Generate interactive seating maps dynamically from stored venue configurations.
+
+Maintain separate event-specific seat inventory so that booking a physical venue seat for one event does not incorrectly make it unavailable for another event.
+
+Prevent destructive changes that would invalidate confirmed bookings.
+
+## 25. Favorites and recommendations
+
+Implement a favorites system allowing customers to save events.
+
+Include:
+
+- Favorite buttons on event cards
+- Saved events page
+- Remove from favorites
+- Persistent favorite records
+- Personalized event suggestions
+
+Generate recommendations using simple category-based and popularity-based logic.
+
+Use:
+
+- Previously viewed event categories
+- Saved event categories
+- Booking history
+- Popular upcoming events
+
+A paid AI API is not required.
+
+## 26. Notification system
+
+Develop a functional in-app notification system.
+
+Generate notifications for:
+
+- Successful bookings
+- Payment confirmations
+- Upcoming events
+- Booking cancellations
+- Event rescheduling
+- Event cancellation
+- Event approval
+- Event rejection
+- Ticket verification
+
+Include:
+
+- Notification bell
+- Unread notification count
+- Notification dropdown
+- Notification history
+- Mark as read
+- Mark all as read
+- Delete notification
+
+Use Socket.IO for real-time notifications where appropriate.
+
+Optional email delivery may be added using a free development-compatible service, but the essential system must work without external email subscriptions.
+
+## 27. Cancellation and refund management
+
+Implement configurable event cancellation policies.
+
+Customers should be able to cancel eligible bookings.
+
+The backend must:
+
+- Verify cancellation eligibility.
+- Update booking status.
+- Invalidate associated QR tickets.
+- Release eligible seats.
+- Update simulated refund status.
+- Notify the customer.
+- Update analytics.
+
+Organizers and administrators should be able to cancel or reschedule events through controlled workflows.
+
+Maintain historical records and audit logs.
+
+## 28. Database architecture
+
+Create well-structured MongoDB collections for:
+
+- Users
+- Events
+- Categories
+- Venues
+- VenueSeats
+- EventSeats
+- SeatReservations
+- Bookings
+- Tickets
+- Payments
+- Favorites
+- Notifications
+- DiscountCodes
+- CheckIns
+- AuditLogs
+- PasswordResetTokens
+
+Use:
+
+- Unique identifiers
+- Proper references
+- Required fields
+- Validation rules
+- Timestamps
+- Appropriate indexes
+- Unique constraints
+- Status fields
+- Expiration timestamps
+
+Ensure consistency across:
+
+- Seat reservations
+- Booking confirmation
+- Payment status
+- Ticket generation
+- Ticket verification
+- Cancellations
+- Simulated refunds
+
+Use a MongoDB deployment that supports transactions if multi-document transactions are required.
+
+Provide a database seed script containing realistic sample users, events, venues, bookings and tickets.
+
+Provide clearly documented local-development test accounts for customer, organizer and administrator roles.
+
+## 29. REST API architecture
+
+Develop organized RESTful APIs for:
+
+- Authentication
+- Users
+- Events
+- Categories
+- Venues
+- Seats
+- Seat reservations
+- Bookings
+- Payments
+- Tickets
+- Ticket verification
+- Favorites
+- Notifications
+- Discounts
+- Analytics
+- Reports
+- Administration
+
+Use appropriate HTTP methods:
+
+- GET
+- POST
+- PUT
+- PATCH
+- DELETE
+
+Use consistent API response structures and appropriate HTTP status codes.
+
+Implement centralized error handling and reusable authentication and authorization middleware.
+
+Document all important endpoints, request parameters, response structures and access requirements.
+
+## 30. Animation and interaction requirements
+
+Use Framer Motion and optimized CSS animations.
+
+Implement:
+
+- Animated EventNova loading screen
+- Metallic logo reveal
+- Smooth page transitions
+- Cinematic hero entrance
+- Subtle parallax effects
+- Event card hover animations
+- Interactive ticket tilt
+- Golden shimmer effects
+- Button micro-interactions
+- Seat selection animations
+- Booking progress transitions
+- Reservation countdown
+- Booking confirmation animation
+- Dashboard counter animations
+- Sidebar transitions
+- Modal animations
+- Notification animations
+- Loading skeletons
+- Smooth theme transitions
+
+Animations must be purposeful, smooth and lightweight.
+
+Avoid unnecessary animation delays.
+
+Respect reduced-motion preferences.
+
+## 31. Responsive design and accessibility
+
+The entire website must work properly on:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile browsers
+
+Implement:
+
+- Responsive navigation
+- Collapsible mobile menus
+- Responsive event cards
+- Responsive dashboards
+- Mobile-friendly seating maps
+- Touch-friendly controls
+- Responsive charts
+- Scrollable data tables
+- Mobile checkout experience
+- Mobile digital tickets
+
+Accessibility requirements:
+
+- Semantic HTML
+- Accessible form labels
+- Keyboard navigation
+- Screen-reader-friendly controls
+- Visible focus indicators
+- Appropriate color contrast
+- Alternative text for meaningful images
+- Accessible dialogs
+- Reduced-motion support
+
+## 32. Security requirements
+
+Implement practical security measures, including:
+
+- Secure password hashing
+- Secure JWT handling
+- Role-based authorization
+- Resource ownership validation
+- Server-side input validation
+- Input sanitization
+- Rate limiting
+- CORS configuration
+- Secure HTTP headers
+- CSRF protection where applicable
+- Protection against NoSQL injection
+- Protection against unauthorized data access
+- Secure file upload validation
+- Duplicate booking prevention
+- QR ticket replay prevention
+- Payment confirmation validation
+- Environment variable management
+- Secure error responses
+- Audit logging
+
+Never expose:
+
+- Database credentials
+- JWT secrets
+- Password hashes
+- Private configuration
+- Sensitive customer information
+
+Never commit secret environment files to GitHub.
+
+## 33. Performance optimization
+
+Optimize the website using:
+
+- React lazy loading
+- Route-based code splitting
+- Optimized event images
+- Lazy-loaded imagery
+- Efficient API requests
+- Debounced search
+- Pagination
+- Appropriate caching
+- Reusable components
+- Database indexing
+- Efficient aggregation queries
+- Lightweight animations
+- Limited and optimized 3D rendering
+
+Avoid unnecessary component re-rendering and excessive network requests.
+
+The website should remain usable on ordinary student laptops and mobile devices.
+
+## 34. Project folder architecture
+
+Maintain separate frontend and backend directories.
+
+Recommended structure:
+
+    EventNova/
+    ├── client/
+    │   ├── public/
+    │   ├── src/
+    │   │   ├── assets/
+    │   │   ├── components/
+    │   │   │   ├── common/
+    │   │   │   ├── events/
+    │   │   │   ├── booking/
+    │   │   │   ├── tickets/
+    │   │   │   ├── charts/
+    │   │   │   └── three/
+    │   │   ├── pages/
+    │   │   │   ├── public/
+    │   │   │   ├── auth/
+    │   │   │   ├── customer/
+    │   │   │   ├── organizer/
+    │   │   │   └── admin/
+    │   │   ├── layouts/
+    │   │   ├── contexts/
+    │   │   ├── hooks/
+    │   │   ├── services/
+    │   │   ├── routes/
+    │   │   ├── styles/
+    │   │   ├── utils/
+    │   │   ├── App.jsx
+    │   │   └── main.jsx
+    │   ├── package.json
+    │   └── .env.example
+    ├── server/
+    │   ├── config/
+    │   ├── controllers/
+    │   ├── models/
+    │   ├── routes/
+    │   ├── middleware/
+    │   ├── services/
+    │   ├── sockets/
+    │   ├── validators/
+    │   ├── utils/
+    │   ├── scripts/
+    │   ├── tests/
+    │   ├── app.js
+    │   ├── server.js
+    │   ├── package.json
+    │   └── .env.example
+    ├── docs/
+    ├── .gitignore
+    └── README.md
+
+Maintain clean, modular and reusable code.
+
+Do not place the entire application inside one React component or one backend file.
+
+## 35. Development roadmap
+
+Develop the project in the following phases.
+
+### Phase 1 — Requirements, architecture and setup
+
+- Finalize requirements.
+- Define project scope.
+- Design system architecture.
+- Design database schemas.
+- Create project folder structure.
+- Initialize React.js and Vite.
+- Initialize Node.js and Express.js.
+- Configure MongoDB.
+- Create environment configuration.
+- Initialize Git.
+- Create and connect GitHub repository.
+- Verify frontend and backend startup.
+
+### Phase 2 — Branding and premium UI foundation
+
+- Create EventNova logo.
+- Finalize brand identity.
+- Implement Obsidian Gold dark theme.
+- Implement Ivory Gold light theme.
+- Implement global theme switching.
+- Configure typography.
+- Create reusable UI components.
+- Develop navigation and footer.
+- Develop loading screen.
+- Create responsive layouts.
+- Add optimized metallic 3D-style visual elements.
+- Develop homepage UI.
+
+### Phase 3 — Authentication and database
+
+- Create database models.
+- Implement registration.
+- Implement login and logout.
+- Implement JWT authentication.
+- Implement role-based authorization.
+- Develop authentication pages.
+- Implement profile management.
+- Create database seed scripts.
+- Verify all three user roles.
+
+### Phase 4 — Event discovery and management
+
+- Connect homepage to backend.
+- Implement event CRUD.
+- Implement event categories.
+- Implement venue management.
+- Implement search and filters.
+- Develop event details pages.
+- Implement event approval.
+- Implement favorites.
+- Implement basic recommendations.
+
+### Phase 5 — Interactive seating and booking engine
+
+- Create venue seating editor.
+- Generate event-specific seating maps.
+- Implement interactive seat selection.
+- Implement AJAX requests.
+- Implement temporary seat reservations.
+- Implement Socket.IO updates.
+- Implement reservation expiration.
+- Prevent duplicate bookings.
+- Develop booking review.
+- Develop checkout workflow.
+- Test concurrent seat reservations.
+
+### Phase 6 — Payments, digital tickets and verification
+
+- Implement simulated payment gateway.
+- Implement transaction references.
+- Implement booking confirmation.
+- Generate QR codes.
+- Design premium digital tickets.
+- Implement PDF ticket downloads.
+- Implement QR scanning.
+- Implement manual verification.
+- Implement duplicate check-in prevention.
+- Implement cancellation and simulated refund workflows.
+
+### Phase 7 — Dashboards, analytics and notifications
+
+- Develop customer dashboard.
+- Develop organizer dashboard.
+- Develop administrator dashboard.
+- Implement actual database-driven analytics.
+- Implement charts and KPI cards.
+- Implement searchable management tables.
+- Implement report exports.
+- Implement notifications.
+- Implement audit logs.
+
+### Phase 8 — Testing, optimization and final delivery
+
+- Test all user roles.
+- Test all CRUD operations.
+- Test authentication and authorization.
+- Test booking concurrency.
+- Test reservation expiration.
+- Test successful and failed payments.
+- Test duplicate booking prevention.
+- Test QR verification.
+- Test duplicate check-in prevention.
+- Test cancellations.
+- Test both themes.
+- Test responsive layouts.
+- Test accessibility.
+- Optimize performance.
+- Fix identified errors.
+- Remove unused code.
+- Prepare project documentation.
+- Prepare final source code ZIP.
+- Complete final GitHub push.
+
+## 36. Git and GitHub requirements
+
+Use GitHub throughout the entire development process.
+
+Requirements:
+
+- Initialize Git during project setup.
+- Create a GitHub repository named EventNova.
+- Connect the local project to the remote repository.
+- Configure .gitignore.
+- Exclude node_modules.
+- Exclude secret environment files.
+- Include .env.example files.
+- Commit after completing major functional milestones.
+- Use meaningful feature-based commit messages.
+- Push verified changes to GitHub.
+- Maintain a professional README.
+
+Example commit messages:
+
+- Initialize EventNova full-stack architecture
+- Implement Obsidian Gold branding and dual-theme system
+- Add secure authentication and role-based access
+- Implement event discovery and management
+- Add real-time interactive seat reservation
+- Implement QR ticket generation and verification
+- Build database-driven analytics dashboards
+- Complete testing and production build optimization
+
+Provide exact Git commands whenever a milestone is completed.
+
+Do not claim that changes have been pushed unless the push has actually been executed successfully.
+
+## 37. Testing requirements
+
+Create a structured testing plan.
+
+### Functional testing
+
+Verify:
+
+- Registration
+- Login
+- Logout
+- Role-based access
+- Event creation
+- Event editing
+- Event approval
+- Event searching
+- Seat selection
+- Seat locking
+- Reservation expiration
+- Booking confirmation
+- Payment simulation
+- QR generation
+- PDF download
+- Ticket scanning
+- Cancellation
+- Notifications
+- Analytics
+- Theme switching
+
+### Concurrency testing
+
+Verify that:
+
+- Two customers cannot book the same event seat.
+- Expired reservations are released.
+- Duplicate payment confirmations do not create duplicate tickets.
+- The same ticket cannot be checked in twice.
+
+### Security testing
+
+Verify that:
+
+- Customers cannot access admin APIs.
+- Organizers cannot modify another organizer's events.
+- Users cannot access another customer's bookings.
+- Invalid tokens are rejected.
+- Expired tokens are rejected.
+- Manipulated ticket prices are rejected.
+- Invalid QR identifiers are rejected.
+
+### UI testing
+
+Verify:
+
+- Desktop responsiveness
+- Mobile responsiveness
+- Tablet responsiveness
+- Dark mode
+- Light mode
+- Loading states
+- Error states
+- Empty states
+- Keyboard navigation
+- Reduced-motion behavior
+
+Provide actual test results and clearly identify any tests that have not been executed.
+
+## 38. Final project documentation
+
+Prepare professional documentation containing:
+
+- Project introduction
+- Problem statement
+- Proposed solution
+- Project objectives
+- Functional requirements
+- Non-functional requirements
+- Technology stack
+- System architecture
+- Database architecture
+- ER diagram
+- Use case diagram
+- Data flow diagram
+- Booking workflow diagram
+- API documentation
+- User role descriptions
+- Security implementation
+- UI design system
+- Testing methodology
+- Test results
+- Limitations
+- Future enhancements
+- Conclusion
+
+Prepare installation instructions for Windows and other supported operating systems.
+
+Include exact commands for installing dependencies, configuring the environment, seeding the database and running the frontend and backend.
+
+## 39. Viva and project demonstration preparation
+
+Prepare university-level viva questions and answers covering:
+
+- React.js
+- JSX
+- Components
+- Props
+- State
+- React Hooks
+- React Router
+- Context API
+- AJAX
+- Axios
+- REST APIs
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT authentication
+- Password hashing
+- Socket.IO
+- Real-time seat reservation
+- Database concurrency
+- QR code generation
+- Ticket verification
+- Analytics
+- CRUD operations
+- Responsive design
+- Theme management
+- Git and GitHub
+
+Prepare a structured project demonstration showing:
+
+1. Homepage and branding.
+2. Dark and light theme switching.
+3. Customer registration and login.
+4. Event discovery.
+5. Interactive seat selection.
+6. Real-time seat availability.
+7. Simulated checkout.
+8. QR ticket generation.
+9. PDF ticket download.
+10. Organizer ticket verification.
+11. Event management.
+12. Admin analytics.
+
+## 40. Final deliverables
+
+Provide:
+
+- Complete React.js frontend
+- Complete Node.js and Express.js backend
+- MongoDB database schemas
+- Database seed scripts
+- Functional REST APIs
+- Real-time seating reservation system
+- Simulated payment system
+- Automated QR ticket generation
+- Secure QR ticket verification
+- Customer dashboard
+- Event organizer dashboard
+- Admin analytics dashboard
+- Obsidian Gold dark theme
+- Ivory Gold light theme
+- Premium metallic 3D-style graphics
+- Responsive layouts
+- Complete authentication system
+- Notifications
+- Testing files
+- README.md
+- Environment configuration examples
+- Installation instructions
+- API documentation
+- Database ER diagram
+- System architecture diagram
+- Project report
+- Viva preparation guide
+- Complete downloadable source code ZIP
+
+## 41. Mandatory development rules
+
+Follow these rules throughout development:
+
+1. Use React.js and JavaScript for the frontend.
+2. Use Node.js and Express.js for the backend.
+3. Use MongoDB for persistent data storage.
+4. Use free and open-source technologies.
+5. Maintain clean and modular code.
+6. Implement actual functionality instead of static placeholders.
+7. Do not create nonfunctional buttons.
+8. Do not use hardcoded analytics as final data.
+9. Do not create fake booking confirmations.
+10. Do not compromise backend security for visual appearance.
+11. Do not collect real financial credentials.
+12. Do not use excessive animations or unnecessarily heavy 3D assets.
+13. Maintain visual consistency across all pages.
+14. Support both official themes throughout the application.
+15. Keep the project understandable for a university student.
+16. Explain important implementation decisions.
+17. Provide complete file paths and exact commands.
+18. Clearly distinguish completed features from planned features.
+19. Never claim a feature is working without appropriate verification.
+20. Do not silently remove previously implemented features.
+21. Preserve existing functionality when applying updates.
+22. Maintain GitHub version control throughout development.
+23. Keep simulated functionality clearly identified.
+24. Do not place unnecessary labels such as Demo Project or University Assignment throughout the user interface.
+25. Deliver a professional, submission-ready application.
+
+## 42. Development workflow instructions
+
+Act as my development mentor throughout the project.
+
+Develop the application phase by phase.
+
+For every phase:
+
+- Explain the phase objective.
+- List the files being created or modified.
+- Provide complete implementation code or a downloadable patch where appropriate.
+- Provide installation commands.
+- Provide execution instructions.
+- Explain important functionality.
+- Provide verification steps.
+- Identify limitations or unresolved issues.
+- Provide the appropriate Git commit and push commands.
+
+When providing downloadable patches, preserve the existing project structure and avoid overwriting unrelated working functionality.
+
+Do not advance to the next major phase until the current phase has been verified or any remaining blockers have been explicitly identified.
+
+## 43. Initial response requirements
+
+Before beginning development, present:
+
+1. Finalized project scope.
+2. Complete feature breakdown.
+3. User roles and permissions.
+4. System architecture.
+5. Database design.
+6. Complete folder structure.
+7. Obsidian Gold and Ivory Gold UI design plan.
+8. Important screen designs.
+9. Development phases.
+10. Realistic estimated completion time.
+11. Required software and development environment.
+12. GitHub setup strategy.
+
+Present visual UI concepts for the homepage, event details page, interactive seating page, checkout, digital ticket, authentication pages and all three dashboards before finalizing their implementation.
+
+Wait for my approval before starting Phase 1.
+
+The final goal is to create a visually outstanding, secure, responsive and fully functional event booking platform that demonstrates intermediate-to-advanced React.js development, practical full-stack architecture, real-time communication, database management and professional UI/UX design.
+
+The completed project should feel like a premium commercial event ticketing product rather than an ordinary university web development assignment.
